@@ -37,7 +37,7 @@ module.exports.deleteCard = (req, res, next) => {
         return;
       }
       // eslint-disable-next-line consistent-return
-      return card.remove().then(() => res.send(card));
+      return card.deleteOne().then(() => res.send(card));
     })
     .catch(next);
 };
